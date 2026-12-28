@@ -28,8 +28,8 @@ except FileNotFoundError:
 st.title("🧫 TERRYv1")
 st.markdown("""
 Quantify bacterial colonies with automated YOLO-based object detection and manual human-in-the-loop corrections.""")
-st.markdown("""It is **highly recommended** to read the [usage instructions and imaging recommendations](https://github.com/diyavakil/counterplusHITL/blob/main/README.md) before use to ensure the best results. Still having issues, or want to submit suggestions for improvements? [Submit a support ticket](https://github.com/diyavakil/counterplushitl/issues/new) or [send me an email with your query](mailto:dvakil@ucmerced.edu).""")
-st.markdown("""A better version of TERRY is coming soon! Stay tuned on this page for announcements and updates.""")
+st.markdown("""It is **highly recommended** to read the [usage instructions and imaging recommendations](https://github.com/diyavakil/TERRYv1/blob/main/README.md) before use to ensure the best results. Still having issues, or want to submit suggestions for improvements? [Submit a support ticket](https://github.com/diyavakil/counterplushitl/issues/new) or [send me an email with your query](mailto:dvakil@ucmerced.edu).""")
+st.markdown("""This colony counter is outdated. TERRYv3 is now available to use [here](https://colonycounter.streamlit.app/)! Are you sure you want to continue using TERRYv1?""")
 
 try:
     model = YOLO("weights.pt")  # load weights
